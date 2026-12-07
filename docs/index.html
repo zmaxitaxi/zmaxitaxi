@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Commit activity · Max Li</title>
+  <link rel="stylesheet" href="activity.css">
+  <script defer src="activity.js"></script>
+</head>
+<body>
+  <main class="page">
+    <a class="back" href="https://github.com/zmaxitaxi">← @zmaxitaxi on GitHub</a>
+    <header class="heading">
+      <div>
+        <h1>Commit activity</h1>
+        <p id="status" role="status">Loading commit history…</p>
+      </div>
+      <button type="button" id="refresh" disabled>Refresh from GitHub</button>
+    </header>
+    <noscript><p>Open the saved chart on the <a href="https://github.com/zmaxitaxi#commit-activity">GitHub profile</a>.</p></noscript>
+
+    <div id="dashboard" hidden>
+      <section class="panel" aria-label="Commit activity charts">
+        <dl class="totals">
+          <div><dt>Commits this month</dt><dd id="month"></dd></div>
+          <div><dt>Commits in 8 weeks</dt><dd id="total"></dd></div>
+          <div><dt>Latest week grade</dt><dd id="grade"></dd></div>
+        </dl>
+        <div class="charts">
+          <figure>
+            <figcaption>Weekly commits</figcaption>
+            <div class="bars" id="weeks" role="group" aria-label="Select a week"></div>
+          </figure>
+          <figure>
+            <figcaption id="daily-caption">Daily commits</figcaption>
+            <div class="heat-map" id="days" role="group" aria-label="Select a day, or use arrow keys to move"></div>
+            <div class="heat-key" aria-hidden="true">
+              <span>Less</span>
+              <span class="cell" data-level="0"></span><span class="cell" data-level="1"></span>
+              <span class="cell" data-level="2"></span><span class="cell" data-level="3"></span>
+              <span class="cell" data-level="4"></span>
+              <span>More</span>
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <section class="panel selection" aria-labelledby="selection-title">
+        <div class="selection-head">
+          <h2 id="selection-title"></h2>
+          <p id="selection-summary" aria-live="polite"></p>
+        </div>
+        <ul id="repositories"></ul>
+      </section>
+
+      <footer class="footer">
+        <p id="scope"></p>
+        <details>
+          <summary>How weekly grades work</summary>
+          <p>A+ is 100+ commits, A is 50–99, B is 20–49, C is 1–19, and D is 0.</p>
+        </details>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
