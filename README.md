@@ -32,8 +32,10 @@ GitHub’s language analysis by code bytes across 13 public source repositories 
 
 ## Commit activity
 
-![Public commit activity from Oct 12 to Dec 6, 2026. 20 commits this month, 380 in eight weeks, and B for the latest week. Includes weekly bars and a daily activity heatmap.](assets/commit-activity-dark.png#gh-dark-mode-only)
-![Public commit activity from Oct 12 to Dec 6, 2026. 20 commits this month, 380 in eight weeks, and B for the latest week. Includes weekly bars and a daily activity heatmap.](assets/commit-activity-light.png#gh-light-mode-only)
+[![Open the interactive commit dashboard. This preview shows 20 commits this month, 380 in eight weeks, and B for the latest week.](assets/commit-activity-dark.png#gh-dark-mode-only)](https://zmaxitaxi.github.io/zmaxitaxi/)
+[![Open the interactive commit dashboard. This preview shows 20 commits this month, 380 in eight weeks, and B for the latest week.](assets/commit-activity-light.png#gh-light-mode-only)](https://zmaxitaxi.github.io/zmaxitaxi/)
+
+[**Explore commit activity**](https://zmaxitaxi.github.io/zmaxitaxi/) · Select a week or day to see commits by repository.
 
 **20 commits this month** · **380 commits over eight weeks** · **B for the latest week**
 
