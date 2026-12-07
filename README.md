@@ -6,55 +6,19 @@
 
 ## Selected projects
 
-### OrbBattleGrounds
-
-A browser arena with repeatable, seed-based battles and replays you can step through.
-
-**1.62K YouTube subscribers** · **1,279,941 total views** as of December 6, 2026.
-
-[Repository](https://github.com/zmaxitaxi/orb-foundry) · [YouTube channel](https://www.youtube.com/@OrbBattlegroundSimulator)
-
-<img width="600" src="assets/orb-battlegrounds.gif" alt="Two glowing orbs collide and send sparks across an arena.">
-
-### Sortify
-
-Scan an item to get disposal guidance based on local recycling rules. I trained the MobileNetV2 waste classifier to **88.5% test accuracy** and built the scan-history backend in FastAPI and Firestore.
-
-[Repository](https://github.com/BoppingNoodles/Sortify) · [Model training](https://github.com/BoppingNoodles/Sortify/pull/19) · [Backend work](https://github.com/BoppingNoodles/Sortify/pull/53)
-
-<img width="600" src="assets/sortify.gif" alt="A scanner sorts a bottle, banana peel, and wrapper into recycling, compost, and landfill.">
-
-### Signal
-
-Turns cited buyer research into outreach drafts for review. I built the product-intake chat and helped ship the demo.
-
-[Repository](https://github.com/hiromaruyama/hackathon-hackw-bay4.0)
-
-<img width="600" src="assets/signal.gif" alt="A buying signal flows through source evidence into an outreach draft for review.">
-
-### Motion Sports
-
-Use webcam motion to swing a paddle, sprint, or play other browser sports games.
-
-[**Play Motion Sports**](https://motion-sports-ebon.vercel.app/) · [Repository](https://github.com/zmaxitaxi/MotionSports)
-
-<img width="600" src="assets/motion-sports.gif" alt="A tracked body pose moves a virtual paddle and returns a ball in table tennis.">
-
-### UrbanPlanner
-
-Compare potential sites for clinics, groceries, and other neighborhood services. I built the Python backend validation toolkit, including independent scoring checks, API tests, and audits for data leakage in the ML model.
-
-[Repository](https://github.com/Gilaze/urban_planner_helper) · [Validation toolkit](https://github.com/Gilaze/urban_planner_helper/pull/1)
-
-<img width="600" src="assets/urban-planner.gif" alt="A parcel map cycles through proposed clinic, grocery, and pharmacy sites.">
+- **OrbBattleGrounds** · Seeded orb battles and frame-by-frame replays. **1.62K YouTube subscribers** and **1,279,941 total views** as of December 6, 2026. [Repository](https://github.com/zmaxitaxi/orb-foundry) · [YouTube](https://www.youtube.com/@OrbBattlegroundSimulator)
+- **Sortify** · I trained the MobileNetV2 waste classifier to **88.5% test accuracy** and built the scan-history backend in FastAPI and Firestore. [Repository](https://github.com/BoppingNoodles/Sortify) · [Model training](https://github.com/BoppingNoodles/Sortify/pull/19) · [Backend work](https://github.com/BoppingNoodles/Sortify/pull/53)
+- **Signal** · I built the product-intake chat and helped ship the demo for this **HackwithBay 4.0 Top 5 finisher**. [Repository](https://github.com/hiromaruyama/hackathon-hackw-bay4.0)
+- 🏅 **Motion Sports** · A webcam-controlled browser arcade and **CSUA Hackathon winner**. [Play Motion Sports](https://motion-sports-ebon.vercel.app/) · [Repository](https://github.com/zmaxitaxi/MotionSports)
+- **UrbanPlanner** · I built the Python backend validation toolkit, including parcel scoring checks, API tests, and ML data-leakage audits. [Repository](https://github.com/Gilaze/urban_planner_helper) · [Validation toolkit](https://github.com/Gilaze/urban_planner_helper/pull/1)
 
 ## Hackathons
 
-- 🏅 **Motion Sports** · **Winner** at the CSUA Hackathon, sponsored by SpaceX. [Project](#motion-sports)
+- 🏅 **Motion Sports** · **Winner** at the CSUA Hackathon, sponsored by SpaceX. [Play Motion Sports](https://motion-sports-ebon.vercel.app/)
 - 🏅 **The Procrastinator** · **Hacker’s Choice** at DDoSki Hacknight. [Repository](https://github.com/zmaxitaxi/DDoSki26-Hacknight)
 - 🏅 **LifeLine** · **Winner** at the Open Project hackathon on the UN Sustainable Development Goals. [Repository](https://github.com/zmaxitaxi/LifeLine)
-- **Signal** · **Top 5 finisher** at HackwithBay 4.0 at AWS Builder Loft. [Project](#signal) · [Event](https://luma.com/x05cmrqh)
-- **UrbanPlanner** · Bash of Berkeley. [Project](#urbanplanner)
+- **Signal** · **Top 5 finisher** at HackwithBay 4.0 at AWS Builder Loft. [Repository](https://github.com/hiromaruyama/hackathon-hackw-bay4.0) · [Event](https://luma.com/x05cmrqh)
+- **UrbanPlanner** · Bash of Berkeley. [Repository](https://github.com/Gilaze/urban_planner_helper)
 
 ## Tech stack
 
