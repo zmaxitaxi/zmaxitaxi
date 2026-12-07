@@ -17,7 +17,7 @@
 - 🏅 **Motion Sports** · **Winner** at the CSUA Hackathon, sponsored by SpaceX. [Play Motion Sports](https://motion-sports-ebon.vercel.app/)
 - 🏅 **The Procrastinator** · **Hacker’s Choice** at DDoSki Hacknight. [Repository](https://github.com/zmaxitaxi/DDoSki26-Hacknight)
 - 🏅 **LifeLine** · **Winner** at the Open Project hackathon on the UN Sustainable Development Goals. [Repository](https://github.com/zmaxitaxi/LifeLine)
-- **Signal** · **Top 5 finisher** at HackwithBay 4.0 at AWS Builder Loft. [Repository](https://github.com/hiromaruyama/hackathon-hackw-bay4.0) · [Event](https://luma.com/x05cmrqh)
+- 🏅 **Signal** · **Top 5 finisher** at HackwithBay 4.0 at AWS Builder Loft. [Repository](https://github.com/hiromaruyama/hackathon-hackw-bay4.0) · [Event](https://luma.com/x05cmrqh)
 - **UrbanPlanner** · Bash of Berkeley. [Repository](https://github.com/Gilaze/urban_planner_helper)
 
 ## Tech stack
