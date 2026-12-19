@@ -27,6 +27,6 @@ I study data science at UC Berkeley. I work on a bunch of cool stuff! Check out 
 | [LifeLine](https://github.com/zmaxitaxi/LifeLine) | Open Project · UN Sustainable Development Goals | 🏅 Winner |
 | [The Procrastinator](https://github.com/zmaxitaxi/DDoSki26-Hacknight) | DDoSki Hacknight | 🏅 Hacker’s Choice |
 | [Signal](https://github.com/hiromaruyama/hackathon-hackw-bay4.0) | [HackwithBay 4.0](https://luma.com/x05cmrqh) · AWS Builder Loft | 🏅 Top 5 |
-| [UrbanPlanner](https://github.com/Gilaze/urban_planner_helper) | Bash of Berkeley | Participant |
+| [UrbanPlanner](https://github.com/Gilaze/urban_planner_helper) | Berkeley Datathon | Participant |
 
 </details>
