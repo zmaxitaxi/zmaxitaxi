@@ -2,7 +2,7 @@
 
 ## Hi, I’m Max Li
 
-I study data science at UC Berkeley. I work on computer vision, game physics, and the APIs behind them.
+I study data science at UC Berkeley. I work on a bunch of cool stuff! Check out some of my favorite projects below!
 
 [Play Motion Sports](https://motion-sports-ebon.vercel.app/) · [Watch OrbBattleGrounds](https://www.youtube.com/@OrbBattlegroundSimulator) · [Explore my commits](https://zmaxitaxi.github.io/zmaxitaxi/)
 
